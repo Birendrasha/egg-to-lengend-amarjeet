@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+}
+#main{
+    width: 100%;
+    height: 100vh;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.box{
+    width: 250px;
+    height: 20vh;
+    background-color: rgb(255, 255, 255);
+    border-radius: 54%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: pink;
+}
